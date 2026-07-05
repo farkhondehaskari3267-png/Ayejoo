@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__
+.py[cod]
+.so
+
+# Virtual environments
+.venv
+venv
+env
+ENV
+
+# Distribution and build artifacts
+dist
+build
+.egg-info
+
+# Testing and coverage
+.pytest_cache
+.coverage
+htmlcov
+.tox
+
+# IDE settings
+.vscode
+.idea
+.swp
+.swo
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Project specific (اگر فایل‌های حساس یا موقتی دارید)
+.log
+.tmp
+.bak
+
+# Database files (اگر دیتابیس محلی دارید)
+.db
+.sqlite3
